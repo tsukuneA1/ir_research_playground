@@ -43,6 +43,23 @@ DATASETS = {
             "lucene-inverted.msmarco-v1-passage.20221004.252b5e.README.md"
         ),
     ),
+    **{
+        name: DatasetSpec(
+            name=name,
+            index=f"beir-v1.0.0-{name}.flat",
+            collection=f"beir-v1.0.0-{name}-test",
+            field_description="contents (title + text)",
+            # BEIRの既定評価と同様に、同一クエリID・文書IDを除外する。
+            exclude_self_match=True,
+            index_build_commit="505594",
+            index_readme=(
+                "https://huggingface.co/datasets/castorini/prebuilt-indexes-beir/blob/main/"
+                "lucene-inverted/flat/"
+                "lucene-inverted.beir-v1.0.0-flat.20221116.505594.README.md"
+            ),
+        )
+        for name in ("fiqa", "arguana", "quora", "nfcorpus")
+    },
 }
 
 

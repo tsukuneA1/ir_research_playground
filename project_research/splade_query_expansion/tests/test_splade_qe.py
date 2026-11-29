@@ -22,19 +22,14 @@ class Analyzer:
 
 
 class Reader:
-<<<<<<< Updated upstream
-=======
     def stats(self) -> dict[str, int]:
         return {"documents": 100}
 
->>>>>>> Stashed changes
     def get_term_counts(self, term: str, analyzer=None) -> tuple[int, int]:
         return (0, 0) if term == "missing" else (1, 1)
 
 
 class SelectionTests(unittest.TestCase):
-<<<<<<< Updated upstream
-=======
     def test_df_filter_before_top_k_and_normalization(self) -> None:
         class FrequencyReader(Reader):
             def get_term_counts(self, term, analyzer=None):
@@ -78,7 +73,6 @@ class SelectionTests(unittest.TestCase):
                 self.encoded, Analyzer(), EmptyReader(), 5, max_df_ratio=0.1
             )
 
->>>>>>> Stashed changes
     def setUp(self) -> None:
         self.encoded = SparseQuery(
             "query",
