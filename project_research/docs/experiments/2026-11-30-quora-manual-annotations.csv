@@ -1,0 +1,41 @@
+qid,group,query,baseline_ndcg,qe_ndcg,primary_category,note
+99605,improved,Who is Pete Best?,0.0,0.38685280723454163,表記・語形・略語,Pete/Peterという名前の表記差をpeterが橋渡し。
+15867,improved,How did rama die?,0.2960819109658652,0.5307212739772434,表記・語形・略語,die/diedの不規則な語形差をdiedが橋渡し。
+481896,improved,What would happen if North Korea launched a nuclear strike against the U.S or South Korea?,0.2890648263178879,0.31546487678572877,表記・語形・略語,U.SとUSの表記差をusが橋渡し。
+127880,improved,Why do I feel a burning sensation after I pee?,0.2890648263178879,0.38685280723454163,同義語・言い換え,peeとurinatingの言い換えをurineの語幹が橋渡し。
+289411,improved,Is there a method to decrease penis size?,0.0,0.43067655807339306,同義語・言い換え,decreaseをreduceに言い換えた正例へ加点。
+294043,improved,How does Google or WhatsApp earn money?,0.0,0.09803928583135704,同義語・言い換え,earn moneyに対するmake moneyへ加点。
+276734,improved,What are the top productivity apps?,0.5,1.0,同義語・言い換え,topに対するbestへ加点。
+139336,improved,Is smoking hookah worse for your health than smoking cigarettes?,0.6601396023754075,0.6843515475204855,同義語・言い換え,健康への悪影響をadverse effectsと表現する正例へeffectで加点。
+83714,improved,Will Germany become a Muslim country before 2050?,0.38685280723454163,0.5,表記・語形・略語,Muslimに対するIslamicの語族差をislamが橋渡し。
+61026,improved,What problem would there be using Sanskrit for programming?,0.46706769398382797,0.6553462294121514,文脈・具体化,Sanskritに対するlanguage補完が正例へ加点。問いの焦点は完全一致ではない。
+88316,improved,What are some symptoms of when you become schizophrenic?,0.2640681225725909,0.38685280723454163,表記・語形・略語,schizophrenic/schizophreniaの派生語差を補完。
+54505,improved,What are the ways to join the Indian armed forces as an officer in final year of graduation and after that (especially engineering)?,0.6055047656192208,0.6749359875559982,文脈・具体化,armed forcesに対する一例のArmyへ加点。正例のうち一部に選択的。
+52994,improved,Which is reliable site to buy used iPhone?,0.43067655807339306,0.5,表記・語形・略語,site/websiteの複合語による表現差をwebsiteが橋渡し。
+63509,improved,What are some colors that go well with grey?,0.0,0.3903800499921017,表記・語形・略語,grey/grayの綴り差をgrayが橋渡し。
+181741,improved,When should I give up on my dreams?,0.8772153153380493,0.9197207891481876,代名詞の言い換え,I/myをyou/yourに言い換えた正例へ加点。
+281791,improved,"According to statistics, what country is most close to gender equality?",0.2890648263178879,0.38685280723454163,文脈・具体化,gender equalityに対するWomenの日という文脈語が正例へ加点。
+100732,improved,Do women enjoy it when they give a man a blowjob?,0.20210734650054757,0.46927872602275644,表記・語形・略語,blowjobとblow jobsの分かち方の差をblowが橋渡し。
+202854,improved,What are the latest technology in IT sector?,0.0,0.46927872602275644,同義語・言い換え,sectorに対するindustryへ加点。
+143978,improved,Why China supports Pakistani terrorism?,0.6542448095688422,0.7541985434892589,表記・語形・略語,Pakistani/Pakistanの派生語差を補完。
+93105,improved,How can I immigrate to the US?,0.16958010263680806,0.3391602052736161,表記・語形・略語,US/USAの略称差を補完。
+171747,worsened,How effective are Facebook ads in generating actual sales?,1.0,0.6309297535714575,判定が曖昧,advertisingが広告主向け効果の未判定質問へ加点。売上という条件は正例にも明記されず、真の悪化か断定できない。
+461481,worsened,What if there is no money?,1.0,0.38685280723454163,焦点・条件のずれ,without/lackが無貨幣世界という近い質問と、無資金で稼ぐという異なる質問の両方を加点。複合的な原因。
+13153,worsened,How 'real' is a show like Made in Chelsea?,1.0,0.6309297535714575,未判定の近い言い換え,fakeで加点された未判定質問は、正例scriptedとほぼ同じ趣旨に見える。ラベル不足の候補。
+276381,worsened,Do you regrert your marriage?,0.867043684838194,0.7668091220635322,焦点・条件のずれ,spouseが配偶者への愛情表現の質問を加点し、結婚への後悔という焦点から外れる。marriedは別の正例に有益。
+28422,worsened,What is perception?,0.3333333333333333,0.2890648263178879,焦点・条件のずれ,realityで知覚と現実の関係が加点され、知覚の定義から関係性の質問へ移る。
+252653,worsened,What's the difference between Turkic and Turkish?,1.0,0.6309297535714575,未判定の近い言い換え,turkで加点された質問はTurkを比較対象に一つ追加した近い質問。明確な検索失敗とは断定できない。
+14900,worsened,Why do people commit suicide?,0.5331722023051788,0.4570288615877953,未判定の近い言い換え,causedで加点されたWhat causes...は元質問Why...の直接的な言い換えに見える。
+99030,worsened,What is a share and what is a share market?,0.9325210919548239,0.9066276098484507,焦点・条件のずれ,stockが投資手順や二用語の比較を加点し、shareの定義という質問の焦点から移る。
+60768,worsened,What do you think about religion? Why?,0.5,0.43067655807339306,焦点・条件のずれ,importantが宗教を学ぶ重要性の質問へ加点し、宗教に対する意見という質問から移る。
+59247,worsened,In which bank should I open my savings account?,0.7529987871806381,0.7294870343865364,未判定の近い言い換え,bestで加点されたIndiaの銀行選びは、India条件を持つ既知正例に近い。ラベル不足の候補。
+52820,worsened,What's the best website to learn extensive programming from?,0.9060254355346823,0.8854598815714874,判定が曖昧,webが学習サイトのwebsiteではなくweb programmingにも一致。適切な具体化か範囲の狭めすぎか曖昧。
+66220,worsened,Who is the best fielder in Indian Cricket team till date?,0.8772153153380493,0.8315546295836225,焦点・条件のずれ,player/captainが加点され、fielderという役割の制約が失われる。
+181794,worsened,What are the best Android games?,0.38685280723454163,0.3065735963827292,未判定の近い言い換え,appで加点されたgaming app for Androidは元質問に非常に近い。
+259637,worsened,How much does autopilot influence a plane? In which phase is it most used?,0.6309297535714575,0.5,未判定の近い言い換え,aircraftで加点された自動操縦の使用量の質問は既知正例に近い。元質問の使用フェーズは正例にも明記されない。
+101642,worsened,Do cats actually love their owners?,0.8065735963827293,0.7977228895450266,判定が曖昧,animalsが愛情深い動物としての猫へ加点。飼い主への愛情から広がるが、既知正例もhumansと広いため断定を避ける。
+198775,worsened,How do I know that I have found the right life partner?,0.4500112274528524,0.4290337866138163,焦点・条件のずれ,marriageがお見合い結婚という追加条件の質問を加点し、相手選び一般から対象を狭める。
+1504,worsened,How should you start learning programming?,0.19518900079066107,0.1731866333482261,未判定の近い言い換え,computerで加点されたプログラミング入門は元質問と非常に近い。
+534631,worsened,What is the best way to practice web development?,0.3562071871080222,0.3333333333333333,焦点・条件のずれ,learning/javaがJavaでの学習を加点し、web開発の練習一般から対象・行為を変える。
+208684,worsened,What is your life motto?,0.6309297535714575,0.5,焦点・条件のずれ,sloganがスローガン等に対するレビューを加点し、自分の座右の銘を尋ねる質問から移る。
+281442,worsened,How do I decorate an 80's bedroom?,0.31546487678572877,0.2890648263178879,未判定の近い言い換え,1980が1980sテーマの寝室を加点。eightiesと表現した既知正例と非常に近い。
