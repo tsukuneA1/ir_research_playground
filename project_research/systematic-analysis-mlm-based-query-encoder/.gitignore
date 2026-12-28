@@ -9,4 +9,9 @@ __pycache__/
 /dataset/msmarco/data/
 
 # Lucene indexes and temporary build directories
-/exp1/indexes/
+/exp1/indexes/*
+!/exp1/indexes/build_splade_v3_index.sh
+!/exp1/indexes/build_splade_v3_index.py
+
+# Generated evaluation results
+/exp1/results/
