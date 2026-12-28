@@ -1,0 +1,14 @@
+[project]
+name = "systematic-analysis-mlm-based-query-encoder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.8.0",
+    "ir-datasets>=0.6.3",
+    "pyserini>=2.5.0",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]

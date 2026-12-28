@@ -1,0 +1,12 @@
+# Python
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded and generated MS MARCO data
+/dataset/msmarco/data/
+
+# Lucene indexes and temporary build directories
+/exp1/indexes/
