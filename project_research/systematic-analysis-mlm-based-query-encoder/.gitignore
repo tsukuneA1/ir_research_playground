@@ -13,5 +13,8 @@ __pycache__/
 !/exp1/indexes/build_splade_v3_index.sh
 !/exp1/indexes/build_splade_v3_index.py
 
-# Generated evaluation results
-/exp1/results/
+# Experiment outputs
+/exp*/results/
+/exp*/checkpoints/
+/exp*/runs/
+/exp*/wandb/
