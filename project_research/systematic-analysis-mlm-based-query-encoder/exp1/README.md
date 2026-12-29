@@ -15,6 +15,14 @@ We fix doc-encoder to SPLADE in this experiment, and investigate 5 patterns as f
 
 ## Results
 
+| Method | MRR@10 |
+| --- | ---: |
+| `no_query_encoding` | 0.3103 |
+| `only_weighting` | 0.3612 |
+| `only_expansion` | 0.3125 |
+| `selection_only` | 0.3367 |
+| `full` | 0.3999 |
+
 ## Conclusion
 
 ## Reference
