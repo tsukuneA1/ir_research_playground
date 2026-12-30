@@ -13,7 +13,7 @@ SCORES = DATA / "cross-encoder-ms-marco-MiniLM-L-6-v2-scores.pkl.gz"
 @dataclass
 class Example:
     query: str
-    doc_ids: list[str]
+    doc_ids: list[int]
     teacher_margins: list[float]
 
 def teacher_rows():
@@ -21,7 +21,7 @@ def teacher_rows():
         scores = {}
 
         for op, value, _ in pickletools.genops(source):
-            if op.name in {"BIGINT", "BIGINT1", "BIGINT2"}:
+            if op.name in {"BININT", "BININT1", "BININT2"}:
                 key = value
             elif op.name == "EMPTY_DICT":
                 qid = key
@@ -44,7 +44,7 @@ def examples(query_path: Path, k: int = 4):
             row = json.loads(line)
             if qid != row["qid"]:
                 raise ValueError(f"Query ID mismatch: {qid} != {row['qid']}")
-            
+
             positives = [pid for pid in row["pos"] if pid in scores]
             negatives = [
                 pid for pid in row["neg"]["bm25"]
